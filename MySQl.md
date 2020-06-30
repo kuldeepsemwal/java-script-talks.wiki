@@ -1,10 +1,10 @@
 # CONSTRAINTS
-NOT NULL
-UNIQUE
-PRIMARY KEY
-FOREIGN KEY
-CHECK
-DEFAULT
+NOT NULL |
+UNIQUE | 
+PRIMARY KEY |
+FOREIGN KEY |
+CHECK |
+DEFAULT |
 
 # FOREIGN KEY
 A foreign key relationship allows you to declare that an index in one table is related to an index in another. It also allows you to place constraints on what may be done to the tables in the relationship. The database enforces the rules of this relationship to maintain referential integrity.
