@@ -5,7 +5,9 @@ All javascript code, v8 engine and the event loop run in one thread.
 
 # Difference between Blocking and Non-blocking?
 
-# Difference between Async and Sync process?
+# Difference between Async and Sync?
+When you execute something synchronously, you wait for it to finish before moving on to another task. When you execute something asynchronously, you can move on to another task before it finishes.
+Node.js is fast because it provide asynchronous APIs for all expensive operations, like network access or filesystem
 
 # Callback
 Node.js, being an asynchronous platform, doesn't wait around for things like file I/O to finish - Node.js uses callbacks.
