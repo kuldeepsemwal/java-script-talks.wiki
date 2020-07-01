@@ -1,5 +1,7 @@
 # Pro and Cons of NodeJs?
 
+# Why NodeJs is single threaded?
+
 # Difference between Blocking and Non-blocking?
 
 # Difference between Async and Sync process?
