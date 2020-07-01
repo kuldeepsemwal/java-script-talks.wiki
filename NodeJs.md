@@ -1,6 +1,7 @@
 # Pro and Cons of NodeJs?
 
 # Why NodeJs is single threaded?
+All javascript code, v8 engine and the event loop run in one thread.
 
 # Difference between Blocking and Non-blocking?
 
