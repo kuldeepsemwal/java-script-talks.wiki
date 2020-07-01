@@ -15,11 +15,17 @@ A callback is a function called at the completion of a given task; this prevents
 
 # Callback, Promise, Async-await.
 
-# Event-loop.
+# Event-loop,Thread-pool.
+In Node.js there are two types of threads: one Event Loop (aka the main loop, main thread, event thread, etc.), and a pool of k Workers in a Worker Pool (aka the threadpool).
+ Event Loop, responding to incoming client requests by executing the appropriate callback.
+ Event Loop will also fulfill the non-blocking asynchronous requests made by its callbacks, e.g., network I/O.
 
-# Thread, Thread-pool.
-
-# Global Objects.
+### I/O-intensive
+DNS: dns.lookup(), dns.lookupService().
+File System: All file system APIs except fs.FSWatcher() and those that are explicitly synchronous use libuv's threadpool.
+### CPU-intensive
+Crypto: crypto.pbkdf2(), crypto.scrypt(), crypto.randomBytes(), crypto.randomFill(), crypto.generateKeyPair().
+Zlib: All zlib APIs except those that are explicitly synchronous use libuv's threadpool.
 
 # Os module.
 ### os.cpus() 
@@ -51,4 +57,41 @@ Will generate:
   external: 49879,
   arrayBuffers: 9386
 }
+
+# Child Processes
+* child_process.exec
+* child_process.execFile
+* child_process.fork
+* child_process.spawn
+
+# Cluster
+A single instance of Node.js runs in a single thread. To take advantage of multi-core systems, the user will sometimes want to launch a cluster of Node.js processes to handle the load.
+The worker processes are spawned using the child_process.fork() method, so that they can communicate with the parent via IPC and pass server handles back and forth.
+
+# Global Objects
+* __dirname
+* __filename
+* clearImmediate(immediateObject)
+* clearInterval(intervalObject)
+* clearTimeout(timeoutObject)
+* exports
+* module
+* require()
+* console
+* global
+* process
+* setImmediate(callback[, ...args])
+* setInterval(callback, delay[, ...args])
+* setTimeout(callback, delay[, ...args])
+* URL
+
+# Errors
+Standard JavaScript errors such as <EvalError>, <SyntaxError>, <RangeError>, <ReferenceError>, <TypeError>, and <URIError>.
+### Error-first callbacks
+Most asynchronous methods exposed by the Node.js core API follow an idiomatic pattern referred to as an error-first callback. With this pattern, a callback function is passed to the method as an argument. When the operation either completes or an e
+
+
+
+
+
 
