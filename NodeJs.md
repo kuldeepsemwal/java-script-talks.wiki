@@ -31,4 +31,24 @@ Returns the total amount of system memory in bytes as an integer.
 
 
 # Process Module
+### process.cpuUsage
+The process.cpuUsage() method returns the user and system CPU time usage of the current process, in an object with properties user and system, whose values are microsecond values (millionth of a second). 
+### process.env
+The process.env property returns an object containing the user environment
+### process.exit([code])
+process.exit(1) -  Calling process.exit() will force the process to exit as quickly as possible even if there are still asynchronous operations pending that have not yet completed fully, including I/O operations to process.stdout and process.stderr.
+### process.memoryUsage()
+The process.memoryUsage() method returns an object describing the memory usage of the Node.js process measured in bytes.
+For example, the code:
+
+console.log(process.memoryUsage());
+Will generate:
+
+{
+  rss: 4935680,
+  heapTotal: 1826816,
+  heapUsed: 650472,
+  external: 49879,
+  arrayBuffers: 9386
+}
 
