@@ -21,5 +21,14 @@ A callback is a function called at the completion of a given task; this prevents
 
 # Global Objects.
 
-# Process and Os module.
+# Os module.
+### os.cpus() 
+Returns an array of objects containing information about each logical CPU core.
+### os.freemem()
+Returns the amount of free system memory in bytes as an integer.
+### os.totalmem()
+Returns the total amount of system memory in bytes as an integer.
+
+
+# Process Module
 
