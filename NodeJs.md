@@ -101,6 +101,24 @@ End the request-response cycle.
 Call the next middleware in the stack.
 If the current middleware function does not end the request-response cycle, it must call next() to pass control to the next middleware function. Otherwise, the request will be left hanging.
 
+### body-parser
+Parse incoming request bodies in a middleware before your handlers, available under the req.body property.
+This module provides the following parsers:
+
+JSON body parser
+Raw body parser
+Text body parser
+URL-encoded form body parser
+
+For multipart bodies, you may be interested in the following modules:
+
+busboy and connect-busboy
+multiparty and connect-multiparty
+formidable
+multer
+
+
+
 
 
 
