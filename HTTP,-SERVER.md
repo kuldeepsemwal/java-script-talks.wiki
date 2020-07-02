@@ -1,0 +1,31 @@
+# List of HTTP status codes
+
+1xx informational response – the request was received, continuing process
+2xx successful – the request was successfully received, understood, and accepted
+3xx redirection – further action needs to be taken in order to complete the request
+4xx client error – the request contains bad syntax or cannot be fulfilled
+5xx server error – the server failed to fulfil an apparently valid request
+
+### 400 Bad Request
+The server cannot or will not process the request due to an apparent client error (e.g., malformed request syntax, size too large, invalid request message framing, or deceptive request routing)
+
+### 401 Unauthorized (RFC 7235)
+Similar to 403 Forbidden, but specifically for use when authentication is required and has failed or has not yet been provided. The response must include a WWW-Authenticate header field containing a challenge applicable to the requested resource. See Basic access authentication and Digest access authentication.[32] 401 semantically means "unauthorised",[33] the user does not have valid authentication credentials for the target resource.
+
+### 402 Payment Required
+
+### 403 Forbidden
+The request contained valid data and was understood by the server, but the server is refusing action. This may be due to the user not having the necessary permissions for a resource or needing an account of some sort, or attempting a prohibited action (e.g. creating a duplicate record where only one is allowed). This code is also typically used if the request provided authentication via the WWW-Authenticate header field, but the server did not accept that authentication. The request should not be repeated.
+
+### 404 Not Found
+
+# 500 Internal Server Error
+A generic error message, given when an unexpected condition was encountered and no more specific message is suitable.[63]
+### 501 Not Implemented
+The server either does not recognize the request method, or it lacks the ability to fulfil the request. Usually this implies future availability (e.g., a new feature of a web-service API).[64]
+### 502 Bad Gateway
+The server was acting as a gateway or proxy and received an invalid response from the upstream server.[65]
+### 503 Service Unavailable
+The server cannot handle the request (because it is overloaded or down for maintenance). Generally, this is a temporary state.[66]
+### 504 Gateway Timeout
+The server was acting as a gateway or proxy and did not receive a timely response from the upstream server.[67]
