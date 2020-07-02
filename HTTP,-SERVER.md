@@ -1,3 +1,34 @@
+# HTTP Requests
+* HTTP requests are messages sent by the client to initiate an action on the server. Their start-line contain three elements:
+* An HTTP method, a verb (like GET, PUT or POST) or a noun (like HEAD or OPTIONS), that describes the action to be performed.
+* The request target, usually a URL,
+* The HTTP version
+
+# Content negotiation
+### Accept
+Informs the server about the types of data that can be sent back.
+### Accept-Charset
+Which character encodings the client understands.
+### Accept-Encoding
+The encoding algorithm, usually a compression algorithm, that can be used on the resource sent back.
+### Accept-Language
+Informs the server about the human language the server is expected to send back. This is a hint and is not necessarily under the full control of the user: the server should always pay attention not to override an explicit user choice (like selecting a language from a dropdown).
+### Content-Disposition
+Indicates if the resource transmitted should be displayed inline (default behavior without the header), or if it should be handled like a download and the browser should present a “Save As” dialog.
+### Content-Length
+The size of the resource, in decimal number of bytes.
+### Content-Type
+Indicates the media type of the resource.
+### Content-Encoding
+Used to specify the compression algorithm.
+### Content-Language
+Describes the human language(s) intended for the audience, so that it allows a user to differentiate according to the users' own preferred language.
+### Content-Location
+Indicates an alternate location for the returned data.
+
+
+
+
 # List of HTTP status codes
 
 1xx informational response – the request was received, continuing process
