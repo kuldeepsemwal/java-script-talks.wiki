@@ -57,3 +57,10 @@ The TRACE method performs a message loop-back test along the path to the target 
 
 ### PATCH
 The PATCH method is used to apply partial modifications to a resource.
+
+# Differences Between Forward Proxy and Reverse Proxy
+The main difference between the two is that forward proxy is used by the client such as a web browser whereas reverse proxy is used by the server such as a web server. Forward proxy can reside in the same internal network as the client, or it can be on the Internet.
+
+If a resource is download many times, then the proxy can cache the content on the server so next time when another computer download the same content, the proxy will send the content that is previously stored on the server to the computer.
+
+Reverse proxy is mainly used by server admins to achieve load balancing and high availability. A website may have several web servers behind the reverse proxy. The reverse proxy server takes requests from the Internet and forward these requests to one of the web servers. 
