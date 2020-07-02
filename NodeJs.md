@@ -27,6 +27,53 @@ File System: All file system APIs except fs.FSWatcher() and those that are expli
 Crypto: crypto.pbkdf2(), crypto.scrypt(), crypto.randomBytes(), crypto.randomFill(), crypto.generateKeyPair().
 Zlib: All zlib APIs except those that are explicitly synchronous use libuv's threadpool.
 
+
+# Stream
+Writable: streams to which data can be written (for example, fs.createWriteStream()).
+Readable: streams from which data can be read (for example, fs.createReadStream()).
+
+### Buffering
+Both Writable and Readable streams will store data in an internal buffer that can be retrieved using writable.writableBuffer or readable.readableBuffer, respectively.
+
+Examples of Writable streams include:
+
+* HTTP requests, on the client
+* HTTP responses, on the server
+* fs write streams
+* zlib streams
+* crypto streams
+* TCP sockets
+* child process stdin
+* process.stdout, process.stderr
+
+### readable.pipe(destination[, options])
+The readable.pipe() method attaches a Writable stream to the readable, causing it to switch automatically into flowing mode and push all of its data to the attached Writable. The flow of data will be automatically managed so that the destination Writable stream is not overwhelmed by a faster Readable stream.
+
+const readable = getReadableStreamSomehow();
+const writable = fs.createWriteStream('file.txt');
+// All the data from readable goes into 'file.txt'.
+readable.pipe(writable);
+
+The readable.pipe() method returns a reference to the destination stream making it possible to set up chains of piped streams:
+
+const r = fs.createReadStream('file.txt');
+const z = zlib.createGzip();
+const w = fs.createWriteStream('file.txt.gz');
+r.pipe(z).pipe(w);
+
+### readable.unpipe([destination])
+The readable.unpipe() method detaches a Writable stream previously attached using the stream.pipe() method.
+
+
+
+
+
+
+
+
+
+
+
 # Os module.
 ### os.cpus() 
 Returns an array of objects containing information about each logical CPU core.
@@ -116,6 +163,11 @@ busboy and connect-busboy
 multiparty and connect-multiparty
 formidable
 multer
+
+
+
+
+
 
 
 
