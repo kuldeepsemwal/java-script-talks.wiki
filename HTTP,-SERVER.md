@@ -64,3 +64,15 @@ The main difference between the two is that forward proxy is used by the client 
 If a resource is download many times, then the proxy can cache the content on the server so next time when another computer download the same content, the proxy will send the content that is previously stored on the server to the computer.
 
 Reverse proxy is mainly used by server admins to achieve load balancing and high availability. A website may have several web servers behind the reverse proxy. The reverse proxy server takes requests from the Internet and forward these requests to one of the web servers. 
+
+
+
+# Microservices
+Microservice architecture – a variant of the service-oriented architecture (SOA) structural style – arranges an application as a collection of loosely coupled services.
+
+* Services in a microservice architecture (MSA) are often processes that communicate over a network to fulfill a goal using technology-agnostic protocols such as HTTP.
+* Services in a microservice architecture are independently deployable.
+* Services are organized around business capabilities.
+* Services can be implemented using different programming languages, databases, hardware and software environment, depending on what fits best.
+* Services are small in size, messaging-enabled, bounded by contexts, autonomously developed, independently deployable, decentralized and built and released with automated processes
+
