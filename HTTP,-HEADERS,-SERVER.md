@@ -36,6 +36,16 @@ Connection: close
 Controls how long a persistent connection should stay open.
 Keep-Alive: timeout=5, max=1000
 
+### Access-Control-Allow-Origin
+The Access-Control-Allow-Origin response header indicates whether the response can be shared with requesting code from the given origin.
+
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Origin: <origin>
+Access-Control-Allow-Origin: null
+
+### Content-Disposition
+Indicates if the resource transmitted should be displayed inline (default behavior without the header), or if it should be handled like a download and the browser should present a “Save As” dialog.
+
 ### Accept
 Informs the server about the types of data that can be sent back.
 ### Accept-Charset
