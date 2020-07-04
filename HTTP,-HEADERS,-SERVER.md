@@ -48,14 +48,28 @@ Indicates if the resource transmitted should be displayed inline (default behavi
 
 ### Accept
 Informs the server about the types of data that can be sent back.
+Accept: text/html
+Accept: image/*
+Accept: */*
+Accept: text/html, application/xhtml+xml, application/xml;q=0.9, */*;q=0.8
+
 ### Accept-Charset
 Which character encodings the client understands.
+Accept-Charset: utf-8, iso-8859-1;q=0.5
+
 ### Accept-Encoding
 The encoding algorithm, usually a compression algorithm, that can be used on the resource sent back.
+Accept-Encoding: gzip
+Accept-Encoding: compress
+Accept-Encoding: deflate
+
 ### Accept-Language
 Informs the server about the human language the server is expected to send back. This is a hint and is not necessarily under the full control of the user: the server should always pay attention not to override an explicit user choice (like selecting a language from a dropdown).
+Accept-Language: fr-CH, fr;q=0.9, en;q=0.8, de;q=0.7, *;q=0.5
+
 ### Content-Disposition
 Indicates if the resource transmitted should be displayed inline (default behavior without the header), or if it should be handled like a download and the browser should present a “Save As” dialog.
+
 ### Content-Length
 The size of the resource, in decimal number of bytes.
 ### Content-Type
