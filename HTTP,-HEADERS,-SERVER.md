@@ -4,7 +4,38 @@
 * The request target, usually a URL,
 * The HTTP version
 
-# Content negotiation
+# Commonly Used Headers
+
+## Caching
+ 
+
+### Age
+The time, in seconds, that the object has been in a proxy cache.
+Age: 24
+
+### Cache-Control
+Directives for caching mechanisms in both requests and responses.
+Cache-Control 
+Cache-Control: max-age=<seconds>
+Cache-Control: no-cache
+
+### Clear-Site-Data
+Clears browsing data (e.g. cookies, storage, cache) associated with the requesting website.
+
+
+### Expires
+The date/time after which the response is considered stale.
+Expires: Wed, 21 Oct 2015 07:28:00 GMT
+
+### Connection
+Controls whether the network connection stays open after the current transaction finishes.
+Connection: keep-alive
+Connection: close
+
+### Keep-Alive
+Controls how long a persistent connection should stay open.
+Keep-Alive: timeout=5, max=1000
+
 ### Accept
 Informs the server about the types of data that can be sent back.
 ### Accept-Charset
